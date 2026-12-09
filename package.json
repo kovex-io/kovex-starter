@@ -1,0 +1,30 @@
+{
+  "name": "kovex-starter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "kovex dev src/app.ts",
+    "build": "kovex build src/app.ts --out dist",
+    "start": "node dist/server.mjs",
+    "test": "node --import tsx --test test/app.test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@kovex/core": "^0.1.0"
+  },
+  "devDependencies": {
+    "@kovex/build": "^0.1.0",
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}
